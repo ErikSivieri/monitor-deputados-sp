@@ -40,13 +40,13 @@
    "urlDocumento",
    "v"
   ],
-  "linhas": 69319,
+  "linhas": 68868,
   "ok": true,
-  "segundos": 6
+  "segundos": 5
  },
  "camara_votacoes": {
-  "votacoes_nominais_plenario": 3937,
-  "votos_sp": 217663,
+  "votacoes_nominais_plenario": 3938,
+  "votos_sp": 217729,
   "ok": true,
   "segundos": 9
  },
@@ -89,46 +89,46 @@
    }
   ],
   "ok": true,
-  "segundos": 147
+  "segundos": 158
  },
  "camara_proposicoes": {
-  "linhas": 129075,
+  "linhas": 129189,
   "situacoes_mais_comuns": [
    [
     "",
-    47210
+    47262
    ],
    [
     "Arquivada",
-    14277
+    14280
    ],
    [
     "Tramitação Finalizada",
-    4829
+    4836
    ],
    [
     "Aguardando Providências Internas",
-    4192
+    4218
    ],
    [
     "Tramitando em Conjunto",
-    3299
+    3301
    ],
    [
     "Aguardando Designação de Relator(a)",
-    2031
+    2034
    ],
    [
     "Pronta para Pauta",
-    1350
+    1360
    ],
    [
     "Aguardando Remessa ao Arquivo",
-    1343
+    1344
    ],
    [
     "Aguardando Despacho do Presidente da Câmara dos Deputados",
-    1237
+    1228
    ],
    [
     "Aguardando Parecer",
@@ -144,15 +144,15 @@
    ],
    [
     "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-    331
+    341
    ],
    [
     "Aguardando Resposta",
-    269
+    271
    ],
    [
     "Aguardando Encaminhamento",
-    226
+    228
    ],
    [
     "Transformado em Norma Jurídica",
@@ -164,27 +164,27 @@
    ],
    [
     "Aguardando Designação - Aguardando Devolução de Relator(a) que deixou de ser Membro",
-    131
-   ],
-   [
-    "Aguardando Autorização do Despacho",
-    122
+    129
    ],
    [
     "Aguardando Despacho do Presidente da Câmara dos Deputados (Análise)",
     122
    ],
    [
+    "Aguardando Autorização do Despacho",
+    114
+   ],
+   [
     "Aguardando Deliberação",
-    117
+    89
+   ],
+   [
+    "Aguardando Envio ao Executivo",
+    85
    ],
    [
     "Aguardando Despacho do Presidente da Câmara dos Deputados (Autorização)",
     60
-   ],
-   [
-    "Aguardando Envio ao Executivo",
-    49
    ],
    [
     "Aguardando Criação de Comissão Temporária",
@@ -192,28 +192,96 @@
    ],
    [
     "Aguardando Deliberação de Recurso",
-    27
+    28
    ]
   ],
   "ok": true,
-  "segundos": 15
+  "segundos": 14
  },
  "cgu_emendas": {
-  "ok": false,
-  "erro": "HTTPError: 400 Client Error:  for url: https://api.portaldatransparencia.gov.br/api-de-dados/emendas?ano=2025&nomeAutor=PAULO+SOARES&pagina=1",
-  "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/util.py\", line 48, in inner\n    r = func(*a, **kw)\n        ^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/transparencia.py\", line 87, in emendas\n    r = com_cache(\"cgu_emendas\", ano, lambda a: _ano(a, alvos, consultas))\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/util.py\", line 156, in com_cache\n    r = func(ano)\n        ^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/transparencia.py\", line 87, in <lambda>\n    r = com_cache(\"cgu_emendas\", ano, lambda a: _ano(a, alvos, consultas))\n                                                ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/transparencia.py\", line 46, in _ano\n    dados = _get({\"ano\": ano, \"nomeAutor\": k_nome, \"pagina\": pagina})\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/transparencia.py\", line 22, in _get\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1024, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 400 Client Error:  for url: https://api.portaldatransparencia.gov.br/api-de-dados/emendas?ano=2025&nomeAutor=PAULO+SOARES&pagina=1\n",
-  "segundos": 145
+  "chaves_2025": [
+   "ano",
+   "autor",
+   "codigoEmenda",
+   "funcao",
+   "localidadeDoGasto",
+   "nomeAutor",
+   "numeroEmenda",
+   "subfuncao",
+   "tipoEmenda",
+   "valorEmpenhado",
+   "valorLiquidado",
+   "valorPago",
+   "valorRestoCancelado",
+   "valorRestoInscrito",
+   "valorRestoPago"
+  ],
+  "exemplo_2025": {
+   "codigoEmenda": "202542920011",
+   "ano": 2025,
+   "tipoEmenda": "Emenda Individual - Transferências com Finalidade Definida",
+   "autor": "ADILSON BARROSO",
+   "nomeAutor": "ADILSON BARROSO",
+   "numeroEmenda": "0011",
+   "localidadeDoGasto": "Nacional",
+   "funcao": "Defesa nacional",
+   "subfuncao": "Formação de recursos humanos",
+   "valorEmpenhado": "100.000,00",
+   "valorLiquidado": "46.649,28",
+   "valorPago": "45.547,67",
+   "valorRestoInscrito": "8.178,00",
+   "valorRestoCancelado": "0,00",
+   "valorRestoPago": "46.274,33"
+  },
+  "chaves_2026": [
+   "ano",
+   "autor",
+   "codigoEmenda",
+   "funcao",
+   "localidadeDoGasto",
+   "nomeAutor",
+   "numeroEmenda",
+   "subfuncao",
+   "tipoEmenda",
+   "valorEmpenhado",
+   "valorLiquidado",
+   "valorPago",
+   "valorRestoCancelado",
+   "valorRestoInscrito",
+   "valorRestoPago"
+  ],
+  "exemplo_2026": {
+   "codigoEmenda": "202638990008",
+   "ano": 2026,
+   "tipoEmenda": "Emenda Individual - Transferências com Finalidade Definida",
+   "autor": "ADRIANA VENTURA",
+   "nomeAutor": "ADRIANA VENTURA",
+   "numeroEmenda": "0008",
+   "localidadeDoGasto": "SÃO PAULO (UF)",
+   "funcao": "Desporto e lazer",
+   "subfuncao": "Desporto comunitário",
+   "valorEmpenhado": "200.000,00",
+   "valorLiquidado": "4.000,00",
+   "valorPago": "4.000,00",
+   "valorRestoInscrito": "0,00",
+   "valorRestoCancelado": "0,00",
+   "valorRestoPago": "0,00"
+  },
+  "linhas": 3780,
+  "deputados_com_emendas": 140,
+  "ok": true,
+  "segundos": 425
  },
  "montagem_federal": {
-  "emendas": 0,
+  "emendas": 3780,
   "parlamentares": 192,
   "sem_tse": [
    "ABELARDO CAMARINHA",
    "OTONIEL LIMA"
   ],
   "n_sem_tse": 2,
-  "divergencia_partido_arquivo_cota": 15825,
-  "linhas_despesa": 69319
+  "divergencia_partido_arquivo_cota": 15703,
+  "linhas_despesa": 68868
  },
  "alesp_cadastro": {
   "ok": false,
@@ -225,7 +293,7 @@
   "ok": false,
   "erro": "RuntimeError: não foi possível baixar https://www.al.sp.gov.br/repositorioDados/deputados/despesas_gabinetes.xml",
   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/util.py\", line 48, in inner\n    r = func(*a, **kw)\n        ^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/alesp.py\", line 58, in despesas\n    f = _xml(f\"{BASE}/deputados/despesas_gabinetes.xml\")\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/alesp.py\", line 29, in _xml\n    arq = baixar(caminho_url)\n          ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/util.py\", line 83, in baixar\n    raise RuntimeError(f\"não foi possível baixar {url}\")\nRuntimeError: não foi possível baixar https://www.al.sp.gov.br/repositorioDados/deputados/despesas_gabinetes.xml\n",
-  "segundos": 54
+  "segundos": 55
  },
  "alesp_proposituras": {
   "ok": false,
@@ -237,13 +305,13 @@
   "ok": false,
   "erro": "RuntimeError: não foi possível baixar https://www.al.sp.gov.br/repositorioDados/processo_legislativo/comissoes_permanentes_presencas.xml",
   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/util.py\", line 48, in inner\n    r = func(*a, **kw)\n        ^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/alesp.py\", line 155, in presencas\n    f = _xml(f\"{BASE}/processo_legislativo/comissoes_permanentes_presencas.xml\")\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/alesp.py\", line 29, in _xml\n    arq = baixar(caminho_url)\n          ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/util.py\", line 83, in baixar\n    raise RuntimeError(f\"não foi possível baixar {url}\")\nRuntimeError: não foi possível baixar https://www.al.sp.gov.br/repositorioDados/processo_legislativo/comissoes_permanentes_presencas.xml\n",
-  "segundos": 55
+  "segundos": 54
  },
  "alesp_normas": {
   "ok": false,
   "erro": "RuntimeError: não foi possível baixar https://www.al.sp.gov.br/repositorioDados/legislacao/legislacao_tipo_normas.xml",
   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/util.py\", line 48, in inner\n    r = func(*a, **kw)\n        ^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/alesp.py\", line 174, in normas\n    f = _xml(f\"{BASE}/legislacao/legislacao_tipo_normas.xml\")\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/alesp.py\", line 29, in _xml\n    arq = baixar(caminho_url)\n          ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/util.py\", line 83, in baixar\n    raise RuntimeError(f\"não foi possível baixar {url}\")\nRuntimeError: não foi possível baixar https://www.al.sp.gov.br/repositorioDados/legislacao/legislacao_tipo_normas.xml\n",
-  "segundos": 187
+  "segundos": 54
  },
  "montagem_estadual": {
   "parlamentares": 0,
@@ -254,7 +322,7 @@
   "normas_casadas": 0
  },
  "geral": {
-  "geradoEm": "2026-12-09 21:02",
-  "tamanho_painel_mb": 7.07
+  "geradoEm": "2026-12-10 23:29",
+  "tamanho_painel_mb": 7.06
  }
 }
