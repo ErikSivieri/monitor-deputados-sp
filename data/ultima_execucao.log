@@ -1,96 +1,97 @@
-05:59:10 início; atualização completa: False
-05:59:10 despesas 2015 ok
-05:59:10 despesas 2016 ok
-05:59:10 despesas 2017 ok
-05:59:10 despesas 2018 ok
-05:59:10 despesas 2019 ok
-05:59:10 despesas 2020 ok
-05:59:10 despesas 2021 ok
-05:59:10 despesas 2022 ok
-05:59:10 despesas 2023 ok
-05:59:10 despesas 2024 ok
-05:59:12 baixado https://www.camara.leg.br/cotas/Ano-2025.csv.zip 6.9 MB
-05:59:14 despesas 2025 ok
-05:59:15 baixado https://www.camara.leg.br/cotas/Ano-2026.csv.zip 5.1 MB
-05:59:16 despesas 2026 ok
-05:59:16 votações 2015 ok
-05:59:16 votações 2016 ok
-05:59:16 votações 2017 ok
-05:59:16 votações 2018 ok
-05:59:16 votações 2019 ok
-05:59:16 votações 2020 ok
-05:59:16 votações 2021 ok
-05:59:16 votações 2022 ok
-05:59:16 votações 2023 ok
-05:59:16 votações 2024 ok
-05:59:18 baixado https://dadosabertos.camara.leg.br/arquivos/votacoes/csv/votacoes-2025.csv 8.8 MB
-05:59:20 baixado https://dadosabertos.camara.leg.br/arquivos/votacoesVotos/csv/votacoesVotos-2025.csv 58.2 MB
-05:59:21 votações 2025 ok
-05:59:22 baixado https://dadosabertos.camara.leg.br/arquivos/votacoes/csv/votacoes-2026.csv 6.3 MB
-05:59:23 baixado https://dadosabertos.camara.leg.br/arquivos/votacoesVotos/csv/votacoesVotos-2026.csv 23.0 MB
-05:59:23 votações 2026 ok
-05:59:24 federais SP desde 2015 : 192
-05:59:25 detalhes 0 / 192
-05:59:40 detalhes 20 / 192
-05:59:54 detalhes 40 / 192
-06:00:12 detalhes 60 / 192
-06:00:29 detalhes 80 / 192
-06:00:46 detalhes 100 / 192
-06:01:02 detalhes 120 / 192
-06:01:18 detalhes 140 / 192
-06:01:33 detalhes 160 / 192
-06:01:47 detalhes 180 / 192
-06:01:55 proposições 2015 ok
-06:01:55 proposições 2016 ok
-06:01:55 proposições 2017 ok
-06:01:55 proposições 2018 ok
-06:01:55 proposições 2019 ok
-06:01:55 proposições 2020 ok
-06:01:55 proposições 2021 ok
-06:01:55 proposições 2022 ok
-06:01:55 proposições 2023 ok
-06:01:55 proposições 2024 ok
-06:01:58 baixado https://dadosabertos.camara.leg.br/arquivos/proposicoesAutores/csv/proposicoesAutores-2025.csv 39.0 MB
-06:02:01 baixado https://dadosabertos.camara.leg.br/arquivos/proposicoes/csv/proposicoes-2025.csv 90.3 MB
-06:02:04 proposições 2025 ok
-06:02:06 baixado https://dadosabertos.camara.leg.br/arquivos/proposicoesAutores/csv/proposicoesAutores-2026.csv 18.5 MB
-06:02:08 baixado https://dadosabertos.camara.leg.br/arquivos/proposicoes/csv/proposicoes-2026.csv 51.3 MB
-06:02:09 proposições 2026 ok
-06:02:09 emendas 2015 140
-06:02:09 emendas 2016 289
-06:02:09 emendas 2017 274
-06:02:09 emendas 2018 320
-06:02:09 emendas 2019 297
-06:02:09 emendas 2020 336
-06:02:09 emendas 2021 349
-06:02:09 emendas 2022 322
-06:02:09 emendas 2023 286
-06:02:09 emendas 2024 395
-06:05:21 emendas 2025 383
-06:08:31 emendas 2026 391
-06:08:34 falha https://www.al.sp.gov.br/repositorioDados/deputados/partidos.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/deputados/partidos.xml tentativa 1
-06:08:40 falha https://www.al.sp.gov.br/repositorioDados/deputados/partidos.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/deputados/partidos.xml tentativa 2
-06:08:51 falha https://www.al.sp.gov.br/repositorioDados/deputados/partidos.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/deputados/partidos.xml tentativa 3
-06:09:06 falha https://www.al.sp.gov.br/repositorioDados/deputados/partidos.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/deputados/partidos.xml tentativa 4
-06:09:26 ERRO em alesp_cadastro não foi possível baixar https://www.al.sp.gov.br/repositorioDados/deputados/partidos.xml
-06:09:27 falha https://www.al.sp.gov.br/repositorioDados/deputados/despesas_gabinetes.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/deputados/despesas_gabinetes.xml tentativa 1
-06:09:33 falha https://www.al.sp.gov.br/repositorioDados/deputados/despesas_gabinetes.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/deputados/despesas_gabinetes.xml tentativa 2
-06:09:43 falha https://www.al.sp.gov.br/repositorioDados/deputados/despesas_gabinetes.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/deputados/despesas_gabinetes.xml tentativa 3
-06:09:59 falha https://www.al.sp.gov.br/repositorioDados/deputados/despesas_gabinetes.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/deputados/despesas_gabinetes.xml tentativa 4
-06:10:19 ERRO em alesp_despesas não foi possível baixar https://www.al.sp.gov.br/repositorioDados/deputados/despesas_gabinetes.xml
-06:10:20 falha https://www.al.sp.gov.br/repositorioDados/processo_legislativo/naturezasSpl.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/processo_legislativo/naturezasSpl.xml tentativa 1
-06:10:25 falha https://www.al.sp.gov.br/repositorioDados/processo_legislativo/naturezasSpl.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/processo_legislativo/naturezasSpl.xml tentativa 2
-06:10:36 falha https://www.al.sp.gov.br/repositorioDados/processo_legislativo/naturezasSpl.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/processo_legislativo/naturezasSpl.xml tentativa 3
-06:10:52 falha https://www.al.sp.gov.br/repositorioDados/processo_legislativo/naturezasSpl.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/processo_legislativo/naturezasSpl.xml tentativa 4
-06:11:12 ERRO em alesp_proposituras não foi possível baixar https://www.al.sp.gov.br/repositorioDados/processo_legislativo/naturezasSpl.xml
-06:11:12 falha https://www.al.sp.gov.br/repositorioDados/processo_legislativo/comissoes_permanentes_presencas.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/processo_legislativo/comissoes_permanentes_presencas.xml tentativa 1
-06:11:18 falha https://www.al.sp.gov.br/repositorioDados/processo_legislativo/comissoes_permanentes_presencas.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/processo_legislativo/comissoes_permanentes_presencas.xml tentativa 2
-06:11:28 falha https://www.al.sp.gov.br/repositorioDados/processo_legislativo/comissoes_permanentes_presencas.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/processo_legislativo/comissoes_permanentes_presencas.xml tentativa 3
-06:11:44 falha https://www.al.sp.gov.br/repositorioDados/processo_legislativo/comissoes_permanentes_presencas.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/processo_legislativo/comissoes_permanentes_presencas.xml tentativa 4
-06:12:04 ERRO em alesp_presencas não foi possível baixar https://www.al.sp.gov.br/repositorioDados/processo_legislativo/comissoes_permanentes_presencas.xml
-06:12:06 falha https://www.al.sp.gov.br/repositorioDados/legislacao/legislacao_tipo_normas.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/legislacao/legislacao_tipo_normas.xml tentativa 1
-06:12:12 falha https://www.al.sp.gov.br/repositorioDados/legislacao/legislacao_tipo_normas.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/legislacao/legislacao_tipo_normas.xml tentativa 2
-06:12:23 falha https://www.al.sp.gov.br/repositorioDados/legislacao/legislacao_tipo_normas.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/legislacao/legislacao_tipo_normas.xml tentativa 3
-06:12:39 falha https://www.al.sp.gov.br/repositorioDados/legislacao/legislacao_tipo_normas.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/legislacao/legislacao_tipo_normas.xml tentativa 4
-06:12:59 ERRO em alesp_normas não foi possível baixar https://www.al.sp.gov.br/repositorioDados/legislacao/legislacao_tipo_normas.xml
-06:12:59 fim
+04:01:38 início; atualização completa: False
+04:01:38 despesas 2015 ok
+04:01:38 despesas 2016 ok
+04:01:38 despesas 2017 ok
+04:01:38 despesas 2018 ok
+04:01:38 despesas 2019 ok
+04:01:38 despesas 2020 ok
+04:01:38 despesas 2021 ok
+04:01:38 despesas 2022 ok
+04:01:38 despesas 2023 ok
+04:01:38 despesas 2024 ok
+04:01:52 baixado https://www.camara.leg.br/cotas/Ano-2025.csv.zip 6.9 MB
+04:01:53 despesas 2025 ok
+04:01:56 baixado https://www.camara.leg.br/cotas/Ano-2026.csv.zip 5.1 MB
+04:01:57 despesas 2026 ok
+04:01:57 votações 2015 ok
+04:01:57 votações 2016 ok
+04:01:57 votações 2017 ok
+04:01:57 votações 2018 ok
+04:01:57 votações 2019 ok
+04:01:57 votações 2020 ok
+04:01:57 votações 2021 ok
+04:01:57 votações 2022 ok
+04:01:57 votações 2023 ok
+04:01:57 votações 2024 ok
+04:02:00 baixado https://dadosabertos.camara.leg.br/arquivos/votacoes/csv/votacoes-2025.csv 8.8 MB
+04:02:03 baixado https://dadosabertos.camara.leg.br/arquivos/votacoesVotos/csv/votacoesVotos-2025.csv 58.2 MB
+04:02:04 votações 2025 ok
+04:02:05 baixado https://dadosabertos.camara.leg.br/arquivos/votacoes/csv/votacoes-2026.csv 6.3 MB
+04:02:07 baixado https://dadosabertos.camara.leg.br/arquivos/votacoesVotos/csv/votacoesVotos-2026.csv 23.0 MB
+04:02:07 votações 2026 ok
+04:02:12 federais SP desde 2015 : 192
+04:02:13 detalhes 0 / 192
+04:02:30 detalhes 20 / 192
+04:02:48 detalhes 40 / 192
+04:03:05 detalhes 60 / 192
+04:03:21 detalhes 80 / 192
+04:03:38 detalhes 100 / 192
+04:03:55 detalhes 120 / 192
+04:04:11 detalhes 140 / 192
+04:04:27 detalhes 160 / 192
+04:04:43 detalhes 180 / 192
+04:04:51 proposições 2015 ok
+04:04:51 proposições 2016 ok
+04:04:51 proposições 2017 ok
+04:04:51 proposições 2018 ok
+04:04:51 proposições 2019 ok
+04:04:51 proposições 2020 ok
+04:04:51 proposições 2021 ok
+04:04:51 proposições 2022 ok
+04:04:51 proposições 2023 ok
+04:04:51 proposições 2024 ok
+04:05:08 falha https://dadosabertos.camara.leg.br/arquivos/proposicoesAutores/csv/proposicoesAutores-2025.csv ('Connection broken: IncompleteRead(31735534 bytes read, 7220902 more expected)', IncompleteRead(31735534 bytes read, 7220902 more expected)) tentativa 1
+04:05:19 baixado https://dadosabertos.camara.leg.br/arquivos/proposicoesAutores/csv/proposicoesAutores-2025.csv 39.0 MB
+04:05:25 baixado https://dadosabertos.camara.leg.br/arquivos/proposicoes/csv/proposicoes-2025.csv 90.3 MB
+04:05:27 proposições 2025 ok
+04:05:29 baixado https://dadosabertos.camara.leg.br/arquivos/proposicoesAutores/csv/proposicoesAutores-2026.csv 18.5 MB
+04:05:32 baixado https://dadosabertos.camara.leg.br/arquivos/proposicoes/csv/proposicoes-2026.csv 51.3 MB
+04:05:34 proposições 2026 ok
+04:05:34 emendas 2015 140
+04:05:34 emendas 2016 289
+04:05:34 emendas 2017 274
+04:05:34 emendas 2018 320
+04:05:34 emendas 2019 297
+04:05:34 emendas 2020 336
+04:05:34 emendas 2021 349
+04:05:34 emendas 2022 322
+04:05:34 emendas 2023 286
+04:05:34 emendas 2024 395
+04:08:52 emendas 2025 383
+04:12:11 emendas 2026 391
+04:12:13 falha https://www.al.sp.gov.br/repositorioDados/deputados/partidos.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/deputados/partidos.xml tentativa 1
+04:12:19 falha https://www.al.sp.gov.br/repositorioDados/deputados/partidos.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/deputados/partidos.xml tentativa 2
+04:12:30 falha https://www.al.sp.gov.br/repositorioDados/deputados/partidos.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/deputados/partidos.xml tentativa 3
+04:12:46 falha https://www.al.sp.gov.br/repositorioDados/deputados/partidos.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/deputados/partidos.xml tentativa 4
+04:13:06 ERRO em alesp_cadastro não foi possível baixar https://www.al.sp.gov.br/repositorioDados/deputados/partidos.xml
+04:13:07 falha https://www.al.sp.gov.br/repositorioDados/deputados/despesas_gabinetes.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/deputados/despesas_gabinetes.xml tentativa 1
+04:13:13 falha https://www.al.sp.gov.br/repositorioDados/deputados/despesas_gabinetes.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/deputados/despesas_gabinetes.xml tentativa 2
+04:13:24 falha https://www.al.sp.gov.br/repositorioDados/deputados/despesas_gabinetes.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/deputados/despesas_gabinetes.xml tentativa 3
+04:13:40 falha https://www.al.sp.gov.br/repositorioDados/deputados/despesas_gabinetes.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/deputados/despesas_gabinetes.xml tentativa 4
+04:14:00 ERRO em alesp_despesas não foi possível baixar https://www.al.sp.gov.br/repositorioDados/deputados/despesas_gabinetes.xml
+04:14:01 falha https://www.al.sp.gov.br/repositorioDados/processo_legislativo/naturezasSpl.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/processo_legislativo/naturezasSpl.xml tentativa 1
+04:14:07 falha https://www.al.sp.gov.br/repositorioDados/processo_legislativo/naturezasSpl.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/processo_legislativo/naturezasSpl.xml tentativa 2
+04:14:18 falha https://www.al.sp.gov.br/repositorioDados/processo_legislativo/naturezasSpl.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/processo_legislativo/naturezasSpl.xml tentativa 3
+04:14:34 falha https://www.al.sp.gov.br/repositorioDados/processo_legislativo/naturezasSpl.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/processo_legislativo/naturezasSpl.xml tentativa 4
+04:14:54 ERRO em alesp_proposituras não foi possível baixar https://www.al.sp.gov.br/repositorioDados/processo_legislativo/naturezasSpl.xml
+04:14:55 falha https://www.al.sp.gov.br/repositorioDados/processo_legislativo/comissoes_permanentes_presencas.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/processo_legislativo/comissoes_permanentes_presencas.xml tentativa 1
+04:15:01 falha https://www.al.sp.gov.br/repositorioDados/processo_legislativo/comissoes_permanentes_presencas.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/processo_legislativo/comissoes_permanentes_presencas.xml tentativa 2
+04:15:12 falha https://www.al.sp.gov.br/repositorioDados/processo_legislativo/comissoes_permanentes_presencas.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/processo_legislativo/comissoes_permanentes_presencas.xml tentativa 3
+04:15:28 falha https://www.al.sp.gov.br/repositorioDados/processo_legislativo/comissoes_permanentes_presencas.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/processo_legislativo/comissoes_permanentes_presencas.xml tentativa 4
+04:15:48 ERRO em alesp_presencas não foi possível baixar https://www.al.sp.gov.br/repositorioDados/processo_legislativo/comissoes_permanentes_presencas.xml
+04:15:49 falha https://www.al.sp.gov.br/repositorioDados/legislacao/legislacao_tipo_normas.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/legislacao/legislacao_tipo_normas.xml tentativa 1
+04:15:55 falha https://www.al.sp.gov.br/repositorioDados/legislacao/legislacao_tipo_normas.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/legislacao/legislacao_tipo_normas.xml tentativa 2
+04:16:06 falha https://www.al.sp.gov.br/repositorioDados/legislacao/legislacao_tipo_normas.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/legislacao/legislacao_tipo_normas.xml tentativa 3
+04:16:23 falha https://www.al.sp.gov.br/repositorioDados/legislacao/legislacao_tipo_normas.xml 503 Server Error: Service Unavailable for url: https://www.al.sp.gov.br/repositorioDados/legislacao/legislacao_tipo_normas.xml tentativa 4
+04:16:43 ERRO em alesp_normas não foi possível baixar https://www.al.sp.gov.br/repositorioDados/legislacao/legislacao_tipo_normas.xml
+04:16:43 fim
