@@ -40,18 +40,18 @@
    "urlDocumento",
    "v"
   ],
-  "linhas": 69412,
+  "linhas": 68612,
   "ok": true,
   "segundos": 5
  },
  "camara_votacoes": {
-  "votacoes_nominais_plenario": 3955,
-  "votos_sp": 218761,
+  "votacoes_nominais_plenario": 3961,
+  "votos_sp": 219081,
   "ok": true,
-  "segundos": 8
+  "segundos": 10
  },
  "camara_deputados": {
-  "total": 192,
+  "total": 191,
   "falhas": [],
   "n_falhas": 0,
   "legislaturas": [
@@ -89,34 +89,34 @@
    }
   ],
   "ok": true,
-  "segundos": 163
+  "segundos": 165
  },
  "camara_proposicoes": {
-  "linhas": 129423,
+  "linhas": 129522,
   "situacoes_mais_comuns": [
    [
     "",
-    47316
+    47381
    ],
    [
     "Arquivada",
-    14291
+    14296
    ],
    [
     "Tramitação Finalizada",
-    4841
+    4847
    ],
    [
     "Aguardando Providências Internas",
-    4289
+    4325
    ],
    [
     "Tramitando em Conjunto",
-    3295
+    3292
    ],
    [
     "Aguardando Designação de Relator(a)",
-    2051
+    2050
    ],
    [
     "Aguardando Remessa ao Arquivo",
@@ -124,11 +124,11 @@
    ],
    [
     "Pronta para Pauta",
-    1368
+    1380
    ],
    [
     "Aguardando Despacho do Presidente da Câmara dos Deputados",
-    1221
+    1219
    ],
    [
     "Aguardando Parecer",
@@ -144,15 +144,15 @@
    ],
    [
     "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-    341
+    323
    ],
    [
     "Aguardando Resposta",
-    258
+    255
    ],
    [
     "Aguardando Encaminhamento",
-    230
+    236
    ],
    [
     "Transformado em Norma Jurídica",
@@ -160,11 +160,11 @@
    ],
    [
     "Aguardando Apreciação pelo Senado Federal",
-    213
+    215
    ],
    [
     "Aguardando Autorização do Despacho",
-    153
+    156
    ],
    [
     "Aguardando Designação - Aguardando Devolução de Relator(a) que deixou de ser Membro",
@@ -176,7 +176,7 @@
    ],
    [
     "Aguardando Deliberação",
-    87
+    63
    ],
    [
     "Aguardando Despacho do Presidente da Câmara dos Deputados (Autorização)",
@@ -196,7 +196,7 @@
    ]
   ],
   "ok": true,
-  "segundos": 15
+  "segundos": 16
  },
  "cgu_emendas": {
   "chaves_2025": [
@@ -229,9 +229,9 @@
    "valorEmpenhado": "100.000,00",
    "valorLiquidado": "46.649,28",
    "valorPago": "45.547,67",
-   "valorRestoInscrito": "8.178,00",
+   "valorRestoInscrito": "5.298,00",
    "valorRestoCancelado": "0,00",
-   "valorRestoPago": "46.274,33"
+   "valorRestoPago": "49.154,33"
   },
   "chaves_2026": [
    "ano",
@@ -267,33 +267,33 @@
    "valorRestoCancelado": "0,00",
    "valorRestoPago": "0,00"
   },
-  "linhas": 3782,
+  "linhas": 3785,
   "deputados_com_emendas": 140,
   "ok": true,
-  "segundos": 428
+  "segundos": 411
  },
  "montagem_federal": {
-  "emendas": 3782,
-  "parlamentares": 192,
+  "emendas": 3785,
+  "parlamentares": 191,
   "sem_tse": [
    "ABELARDO CAMARINHA",
    "OTONIEL LIMA"
   ],
   "n_sem_tse": 2,
-  "divergencia_partido_arquivo_cota": 15825,
-  "linhas_despesa": 69412
+  "divergencia_partido_arquivo_cota": 15658,
+  "linhas_despesa": 68612
  },
  "alesp_cadastro": {
   "ok": false,
   "erro": "RuntimeError: não foi possível baixar https://www.al.sp.gov.br/repositorioDados/deputados/partidos.xml",
   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/util.py\", line 48, in inner\n    r = func(*a, **kw)\n        ^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/alesp.py\", line 41, in cadastro\n    f = _xml(f\"{BASE}/deputados/partidos.xml\")\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/alesp.py\", line 29, in _xml\n    arq = baixar(caminho_url)\n          ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/util.py\", line 83, in baixar\n    raise RuntimeError(f\"não foi possível baixar {url}\")\nRuntimeError: não foi possível baixar https://www.al.sp.gov.br/repositorioDados/deputados/partidos.xml\n",
-  "segundos": 55
+  "segundos": 57
  },
  "alesp_despesas": {
   "ok": false,
   "erro": "RuntimeError: não foi possível baixar https://www.al.sp.gov.br/repositorioDados/deputados/despesas_gabinetes.xml",
   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/util.py\", line 48, in inner\n    r = func(*a, **kw)\n        ^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/alesp.py\", line 58, in despesas\n    f = _xml(f\"{BASE}/deputados/despesas_gabinetes.xml\")\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/alesp.py\", line 29, in _xml\n    arq = baixar(caminho_url)\n          ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/util.py\", line 83, in baixar\n    raise RuntimeError(f\"não foi possível baixar {url}\")\nRuntimeError: não foi possível baixar https://www.al.sp.gov.br/repositorioDados/deputados/despesas_gabinetes.xml\n",
-  "segundos": 55
+  "segundos": 54
  },
  "alesp_proposituras": {
   "ok": false,
@@ -305,13 +305,13 @@
   "ok": false,
   "erro": "RuntimeError: não foi possível baixar https://www.al.sp.gov.br/repositorioDados/processo_legislativo/comissoes_permanentes_presencas.xml",
   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/util.py\", line 48, in inner\n    r = func(*a, **kw)\n        ^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/alesp.py\", line 155, in presencas\n    f = _xml(f\"{BASE}/processo_legislativo/comissoes_permanentes_presencas.xml\")\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/alesp.py\", line 29, in _xml\n    arq = baixar(caminho_url)\n          ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/util.py\", line 83, in baixar\n    raise RuntimeError(f\"não foi possível baixar {url}\")\nRuntimeError: não foi possível baixar https://www.al.sp.gov.br/repositorioDados/processo_legislativo/comissoes_permanentes_presencas.xml\n",
-  "segundos": 57
+  "segundos": 54
  },
  "alesp_normas": {
   "ok": false,
   "erro": "RuntimeError: não foi possível baixar https://www.al.sp.gov.br/repositorioDados/legislacao/legislacao_tipo_normas.xml",
   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/util.py\", line 48, in inner\n    r = func(*a, **kw)\n        ^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/alesp.py\", line 174, in normas\n    f = _xml(f\"{BASE}/legislacao/legislacao_tipo_normas.xml\")\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/alesp.py\", line 29, in _xml\n    arq = baixar(caminho_url)\n          ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/util.py\", line 83, in baixar\n    raise RuntimeError(f\"não foi possível baixar {url}\")\nRuntimeError: não foi possível baixar https://www.al.sp.gov.br/repositorioDados/legislacao/legislacao_tipo_normas.xml\n",
-  "segundos": 56
+  "segundos": 55
  },
  "montagem_estadual": {
   "parlamentares": 0,
@@ -322,7 +322,7 @@
   "normas_casadas": 0
  },
  "geral": {
-  "geradoEm": "2026-12-16 16:29",
-  "tamanho_painel_mb": 7.08
+  "geradoEm": "2026-12-17 12:47",
+  "tamanho_painel_mb": 7.06
  }
 }
