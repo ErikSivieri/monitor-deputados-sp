@@ -40,15 +40,15 @@
    "urlDocumento",
    "v"
   ],
-  "linhas": 69027,
+  "linhas": 70771,
   "ok": true,
-  "segundos": 6
+  "segundos": 7
  },
  "camara_votacoes": {
   "votacoes_nominais_plenario": 3963,
   "votos_sp": 219188,
   "ok": true,
-  "segundos": 11
+  "segundos": 9
  },
  "camara_deputados": {
   "total": 192,
@@ -89,7 +89,7 @@
    }
   ],
   "ok": true,
-  "segundos": 169
+  "segundos": 146
  },
  "camara_proposicoes": {
   "linhas": 129699,
@@ -196,7 +196,7 @@
    ]
   ],
   "ok": true,
-  "segundos": 51
+  "segundos": 16
  },
  "cgu_emendas": {
   "chaves_2025": [
@@ -278,7 +278,7 @@
   "linhas": 3787,
   "deputados_com_emendas": 140,
   "ok": true,
-  "segundos": 399
+  "segundos": 392
  },
  "montagem_federal": {
   "emendas": 3787,
@@ -288,14 +288,14 @@
    "OTONIEL LIMA"
   ],
   "n_sem_tse": 2,
-  "divergencia_partido_arquivo_cota": 15703,
-  "linhas_despesa": 69027
+  "divergencia_partido_arquivo_cota": 16001,
+  "linhas_despesa": 70771
  },
  "alesp_cadastro": {
   "ok": false,
   "erro": "RuntimeError: não foi possível baixar https://www.al.sp.gov.br/repositorioDados/deputados/partidos.xml",
   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/util.py\", line 48, in inner\n    r = func(*a, **kw)\n        ^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/alesp.py\", line 41, in cadastro\n    f = _xml(f\"{BASE}/deputados/partidos.xml\")\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/alesp.py\", line 29, in _xml\n    arq = baixar(caminho_url)\n          ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/util.py\", line 83, in baixar\n    raise RuntimeError(f\"não foi possível baixar {url}\")\nRuntimeError: não foi possível baixar https://www.al.sp.gov.br/repositorioDados/deputados/partidos.xml\n",
-  "segundos": 56
+  "segundos": 55
  },
  "alesp_despesas": {
   "ok": false,
@@ -319,7 +319,7 @@
   "ok": false,
   "erro": "RuntimeError: não foi possível baixar https://www.al.sp.gov.br/repositorioDados/legislacao/legislacao_tipo_normas.xml",
   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/util.py\", line 48, in inner\n    r = func(*a, **kw)\n        ^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/alesp.py\", line 174, in normas\n    f = _xml(f\"{BASE}/legislacao/legislacao_tipo_normas.xml\")\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/alesp.py\", line 29, in _xml\n    arq = baixar(caminho_url)\n          ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/monitor-deputados-sp/monitor-deputados-sp/coletor/util.py\", line 83, in baixar\n    raise RuntimeError(f\"não foi possível baixar {url}\")\nRuntimeError: não foi possível baixar https://www.al.sp.gov.br/repositorioDados/legislacao/legislacao_tipo_normas.xml\n",
-  "segundos": 56
+  "segundos": 55
  },
  "montagem_estadual": {
   "parlamentares": 0,
@@ -330,7 +330,7 @@
   "normas_casadas": 0
  },
  "geral": {
-  "geradoEm": "2026-12-24 13:18",
-  "tamanho_painel_mb": 7.08
+  "geradoEm": "2026-12-25 13:24",
+  "tamanho_painel_mb": 7.13
  }
 }
